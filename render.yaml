@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: supermarkt-chaos
+    runtime: python
+    plan: free
+    buildCommand: python -m zipfile -e game.zip . && pip install -r requirements.txt
+    startCommand: python server.py
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.10
