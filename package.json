@@ -1,0 +1,9 @@
+{
+  "name": "supermarkt-chaos-online",
+  "private": true,
+  "scripts": {
+    "build": "node prepare-cloudflare.cjs",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "devDependencies": {"wrangler":"4.176.0","fflate":"0.8.2"}
+}
