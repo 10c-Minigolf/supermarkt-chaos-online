@@ -1,5 +1,6 @@
 # Supermarkt Chaos • Online
-
+https://super-kashata-11c6d3.netlify.app
+(das spiel in es auszutesten)
 Im GitHub-Repository ist der Ordner game in game.zip komprimiert. Render entpackt ihn automatisch. Für lokale Tests zuerst python3 -m zipfile -e game.zip . ausführen.
 
 Das hier ist das Serverprojekt. Die ZIP für CrazyGames entsteht erst nach dem Hosting.
